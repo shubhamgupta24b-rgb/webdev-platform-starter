@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WebDev Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>WebDev Platform</h1>
+  </header>
+
+  <div class="layout">
+    <main class="content">
+      <h2>New Submission</h2>
+
+      <button class="add-btn" onclick="toggleBlock()">➕ Add Block</button>
+
+      <div id="add-block" class="add-block hidden">
+        <label>Block Type</label>
+        <select>
+          <option>Frontend</option>
+          <option>Backend</option>
+          <option>Project</option>
+        </select>
+
+        <label>Tech Stack</label>
+        <select>
+          <option>HTML / CSS / JS</option>
+          <option>React</option>
+          <option>Next.js</option>
+          <option>Node.js</option>
+        </select>
+
+        <label>Code or GitHub Repo</label>
+        <textarea placeholder="Write code or paste GitHub repo link..."></textarea>
+
+        <div class="block-footer">
+          <span>Cost: ₹0.10</span>
+          <button class="submit-btn">Submit Block</button>
+        </div>
+      </div>
+    </main>
+
+    <aside class="ad-column">
+      <div class="ad-card">
+        <small>Sponsored</small>
+        <h4>Dev Tools</h4>
+        <p>Build and debug web apps faster.</p>
+        <a href="#">Learn more</a>
+      </div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
